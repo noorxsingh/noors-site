@@ -5,4 +5,4 @@
 ## Pages
 - [Favorite meal](meal.md)
 
-![a picture](./images/pic.png)
+![a picture](./burrito.jpg)
